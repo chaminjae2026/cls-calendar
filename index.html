@@ -568,7 +568,7 @@ function drawHighTable(){
   var head = '<th scope="col" class="school">학교</th><th scope="col" class="grade">학년</th>';
   HIGH_DATES.forEach(function(k){
     var d = parseInt(k.split('-')[1],10);
-    head += '<th scope="col">'+d+'/'+parseInt(k.split('-')[0],10)+'<br><span style="font-weight:700;color:#9AA4B2">('+WD[new Date(YEAR,MONTH-1,d).getDay()]+')</span></th>';
+    head += '<th scope="col">'+parseInt(k.split('-')[0],10)+'/'+d+'<br><span style="font-weight:700;color:#9AA4B2">('+WD[new Date(YEAR,MONTH-1,d).getDay()]+')</span></th>';
   });
   document.getElementById('highHead').innerHTML = head;
 
